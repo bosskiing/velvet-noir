@@ -1,0 +1,80 @@
+{
+  "duration": 210,
+  "video": "",
+  "voice": "",
+  "alpha": false,
+  "matte": "",
+  "footer": "",
+  "music": "_set/pulse.wav",
+  "gain": 0.65,
+  "scenes": [
+    {
+      "start": 0,
+      "type": "studio",
+      "title": "VELVET",
+      "photos": []
+    },
+    {
+      "start": 60,
+      "type": "paper",
+      "title": "CATATAN",
+      "number": "01",
+      "note": "Satu potongan kecil",
+      "noteY": 582,
+      "label": "SATU CERITA",
+      "labelY": 804
+    },
+    {
+      "start": 120,
+      "type": "phone",
+      "number": "02",
+      "title": "URUTAN",
+      "image": "_set/list.svg",
+      "sourceWidth": 600,
+      "rows": [
+        [125, 226, 126],
+        [140, 374, 126]
+      ]
+    },
+    {
+      "start": 162,
+      "type": "studio",
+      "title": "NOIR",
+      "zoom": 1,
+      "cta": "Velvet Noir",
+      "button": "Ikuti",
+      "click": 189,
+      "after": "Diikuti"
+    }
+  ],
+  "captions": [
+    [
+      [0, "Mulai"],
+      [13, "dari"],
+      [23, "sini"]
+    ],
+    [
+      [35, "Susun"],
+      [45, "ide"]
+    ],
+    [
+      [60, "Tulis"],
+      [75, "catatan"]
+    ],
+    [
+      [94, "Cari"],
+      [102, "intinya"]
+    ],
+    [
+      [120, "Pilih"],
+      [140, "urutan"]
+    ],
+    [
+      [162, "Bagikan"],
+      [180, "ceritamu"]
+    ]
+  ],
+  "keywords": ["ceritamu", "catatan", "sini"],
+  "snaps": [23, 75, 125, 140, 189],
+  "chimes": [94, 189]
+}

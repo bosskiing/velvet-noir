@@ -1,0 +1,26 @@
+{
+  "name": "velvet-noir",
+  "private": true,
+  "dependencies": {
+    "@fontsource/anton": "5.3.1",
+    "@fontsource/caveat": "5.3.1",
+    "@fontsource/oswald": "5.3.1",
+    "@fontsource/plus-jakarta-sans": "5.3.1",
+    "@fontsource/six-caps": "5.3.1",
+    "@remotion/cli": "4.0.551",
+    "react": "19.2.3",
+    "react-dom": "19.2.3",
+    "remotion": "4.0.551"
+  },
+  "scripts": {
+    "setup": "npm ci && npm run check",
+    "check": "node scripts/prepare.mjs",
+    "studio": "npm run check && remotion studio src/index.ts",
+    "still": "npm run check && remotion still src/index.ts VelvetNoir out/preview.png",
+    "render": "npm run check && remotion render src/index.ts VelvetNoir out/film.mp4 --crf=16 --concurrency=2",
+    "footage": "node scripts/footage.mjs"
+  },
+  "engines": {
+    "node": ">=22"
+  }
+}
